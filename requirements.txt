@@ -1,0 +1,8 @@
+gradio
+datasets
+sentence-transformers
+faiss-cpu
+langchain
+langchain-text-splitters
+openai
+numpy
